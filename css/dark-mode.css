@@ -1,0 +1,86 @@
+/* Dark Mode Styles */
+body.dark {
+    background: #212121;
+    color: #ececf1;
+}
+
+.dark .sidebar {
+    background: #171717;
+    border-right-color: #2f2f2f;
+}
+
+.dark .chat-item:hover {
+    background: #2f2f2f;
+}
+
+.dark .chat-item.active {
+    background: #343541;
+}
+
+.dark .bg-white {
+    background: #343541 !important;
+}
+
+.dark .border-gray-200 {
+    border-color: #2f2f2f !important;
+}
+
+.dark .border-gray-300 {
+    border-color: #444654 !important;
+}
+
+.dark .text-gray-800 {
+    color: #ececf1 !important;
+}
+
+.dark .text-gray-700 {
+    color: #d1d5db !important;
+}
+
+.dark .text-gray-600 {
+    color: #9ca3af !important;
+}
+
+.dark .text-gray-500 {
+    color: #6b7280 !important;
+}
+
+.dark .bg-gray-100 {
+    background: #444654 !important;
+}
+
+.dark .bg-gray-50 {
+    background: #2a2b32 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+    background: #40414f;
+    color: #ececf1;
+    border-color: #565869;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+    border-color: #8e8ea0;
+    outline: none;
+}
+
+.dark button:disabled {
+    opacity: 0.3;
+}
+
+.dark pre {
+    background: #000000;
+    border: 1px solid #2f2f2f;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #565869;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #6e6e80;
+}
